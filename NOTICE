@@ -1,0 +1,25 @@
+goutoujunshi-jev
+===============
+
+本 skill 整合自以下两个 MIT 许可的开源项目。
+
+1. goutoujunshi（狗头军师）
+   https://github.com/shengjidaguai-china/goutoujunshi
+   Copyright (c) 2026 powerycy
+   使用部分：references/knowledge/、references/practical/ 全部内容（由 scripts 拉取，未重新分发），
+   以及 SKILL.md 中的核心原则、首次使用问卷、输入证据边界、按需加载表、
+   经典社交体系边界与安全边界（经改写）。
+   许可：MIT，见 LICENSE
+
+2. jev-chat-jarvis-mac（Jev 聊天助手，macOS）
+   https://github.com/jev-chat/jev-chat-jarvis-mac
+   Copyright © 2026 eatmoreduck 与 jev-chat 贡献者
+   使用部分：仅设计思路——双层结构（判断层只判意图与风险、生成层负责写候选、
+   再由判断层排序）、意图与风险分级的产品形态、话术分组与候选数量约定。
+   未复制其任何代码或文档原文。
+   许可：MIT
+
+本整合项目新增内容：references/judge/00-Jev判断层.md、
+references/judge/01-候选回复生成与排序.md、重写的 SKILL.md 与 README.md。
+
+本项目为独立整合，与上述项目作者无隶属关系，不使用其名称暗示由原作者出品或背书。
